@@ -1,0 +1,3 @@
+#!/bin/bash
+
+kikit panelize -p ckt-avrprogrammer-array.json ckt-avrprogrammer.kicad_pcb ckt-avrprogrammer-array.kicad_pcb
