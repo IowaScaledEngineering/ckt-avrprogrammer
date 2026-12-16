@@ -1,0 +1,39 @@
+{
+    "layout": {
+        "type": "grid",
+        "rows": 2,
+        "cols": 4,
+        "space": "100mil",
+    },
+    "tabs": {
+        "type": "annotation",
+        "width": "100mil"
+    },
+    "cuts": {
+        "type": "mousebites",
+        "drill": "0.5mm",
+        "spacing": "0.75mm",
+        "offset": "0mm",
+    },
+    "framing": {
+        "type": "frame",
+        "cuts": "none",
+        "space": "100mil",
+        "width": "200mil",
+    },
+    "fiducials": {
+        "type": "3fid",
+        "hoffset": "100mil",
+        "voffset": "300mil",
+        "coppersize": "1mm",
+        "opening": "2mm",
+    },
+    "post": {
+        "millradius": "50mil",
+    },
+    "copperfill": {
+        "type": "solid",
+        "clearance": "100mil",
+        "layers": "F.Cu",
+    },
+}
